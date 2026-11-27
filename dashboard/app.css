@@ -98,6 +98,18 @@ tbody tr[data-selected="true"] { background: color-mix(in srgb, var(--accent) 8%
 .status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 
 .model { margin-top: var(--step-4); padding: var(--step-5); display: grid; gap: var(--step-3); }
+.mults td, .mults th { padding: var(--step-2) var(--step-3); }
+.bars { margin-top: var(--step-4); padding: var(--step-4) var(--step-5); display: grid; gap: var(--step-1); }
+.bars h2 { margin-bottom: 0; }
+.bar-row { display: grid; grid-template-columns: 190px 1fr 90px; align-items: center; gap: var(--step-3); font-size: 13px; }
+.bar-label { color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.bar-track { height: 8px; border-radius: 4px; background: color-mix(in srgb, var(--border) 60%, var(--surface)); overflow: hidden; }
+.bar-track i { display: block; height: 100%; background: var(--accent); }
+.bar-row .num { text-align: right; }
+.tag {
+  display: inline-block; width: fit-content; margin-top: 2px; padding: 1px 6px; border: 1px solid var(--border);
+  border-radius: 999px; color: var(--muted); font-size: 11px; font-family: var(--font-num);
+}
 .formula { font-family: var(--font-num); font-size: 13px; line-height: 1.7; color: var(--muted); overflow-wrap: anywhere; }
 .empty { padding: var(--step-7) var(--step-5); text-align: center; display: grid; gap: var(--step-3); justify-items: center; }
 .empty p { color: var(--muted); }
